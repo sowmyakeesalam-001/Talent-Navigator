@@ -1,7 +1,7 @@
 #  Talent Navigator
 
 ### Your Smart Career Guidance and Job Navigation Platform
-#<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/665afc30-a079-4654-baf9-9a968aadcf7a" />
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/665afc30-a079-4654-baf9-9a968aadcf7a" />
 
 
 ## About the Project
