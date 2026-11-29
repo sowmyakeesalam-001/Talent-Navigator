@@ -24,6 +24,9 @@ Talent Navigator is a web-based career guidance and job navigation platform desi
 - **Job Tips:** Access useful career and job preparation tips.
 - **Admin Dashboard:** Manage job information and announcements.
 - **Candidate Management:** View and manage candidate records.
+  
+##  link for Talent Navigator
+-https://sowmyakeesalam-001.github.io/Talent-Navigator/
 
 ##  Technologies Used
 
